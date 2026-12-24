@@ -688,7 +688,6 @@ export class JmapClient {
           "keywords", 
           "headers", 
           "header:List-Unsubscribe:asURLs", 
-          "header:List-Unsubscribe:asText", 
           "attachments",
           "hasAttachment"
         ],
